@@ -1,0 +1,7 @@
+# 실제 성과 데이터는 커밋하지 않는다 (샘플 2025-01-01 파일만 예외로 강제 추가)
+data/
+merged_data.csv
+
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
